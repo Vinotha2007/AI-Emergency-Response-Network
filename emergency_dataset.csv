@@ -1,0 +1,11 @@
+Emergency_Type,People_Affected,Injury_Level,Delay_Min,Location,Time_of_Day,Severity
+Accident,2,High,5,Highway,Night,Critical
+Fire,5,High,3,Residential,Evening,Critical
+Minor Injury,1,Low,15,School,Morning,Low
+Flood,20,High,10,Rural,Night,Critical
+Medical Emergency,1,Medium,8,Home,Afternoon,Medium
+Gas Leak,8,Medium,6,Residential,Night,Critical
+Road Accident,3,High,4,Highway,Evening,Critical
+Power Failure,0,Low,20,Urban,Night,Low
+Earthquake,30,High,2,Urban,Morning,Critical
+Fire,2,Medium,7,Office,Afternoon,Medium
