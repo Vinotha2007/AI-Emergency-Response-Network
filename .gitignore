@@ -1,2 +1,4 @@
 __pycache__/
-*.pyc
+*.pdf
+severity_dashboard.html
+emergency_types_dashboard.html
